@@ -1,0 +1,81 @@
+@define-color bg            #0d0d0d;
+@define-color bg-alt        #1b1b1b;
+@define-color fg            #f5f5f5;
+@define-color muted         #9d9d9d;
+@define-color accent        #ba2636;
+@define-color accent-hover  #e54a5a;
+@define-color accent-dark   #8e2a34;
+
+* {
+    all: unset;
+    font-family: "0xProto Nerd Font", sans-serif;
+    font-weight: bold;
+    font-size: 15px;
+    color: @fg;
+}
+
+#waybar {
+    background: linear-gradient(135deg, #0d0d0d 0%, #1b1b1b 50%, #0d0d0d 100%);
+    border-bottom: 1px solid alpha(#ba2636, 0.3);
+    padding: 0 16px;
+}
+
+/* Workspaces */
+#workspaces button {
+    min-width: 28px;
+    padding: 0 10px;
+    margin: 0 4px;
+    transition: background 0.2s ease;
+}
+
+#workspaces button:hover {
+    background: alpha(#ba2636, 0.12);
+}
+
+#workspaces button.focused,
+#workspaces button.active {
+    background: alpha(#ba2636, 0.25);
+    color: @accent-hover;
+}
+
+/* Center & right modules */
+#temperature, #memory, #cpu, #custom-distro, #clock,
+#network, #bluetooth, #pulseaudio, #backlight, #battery,
+#mpris, #custom-timew {
+    padding: 0 10px;
+    margin: 0 2px;
+    transition: background 0.2s ease;
+}
+
+#custom-timew { min-width: 100px; }
+
+#custom-distro {
+    font-size: 24px;
+    padding: 0 18px 0 14px;
+    margin: 0 14px 0 10px;
+    color: @accent;
+}
+
+#clock { color: @fg; }
+
+/* Hover */
+#clock:hover, #network:hover, #bluetooth:hover,
+#temperature:hover, #memory:hover, #cpu:hover,
+#pulseaudio:hover, #backlight:hover, #battery:hover,
+#custom-timew:hover, #mpris:hover {
+    background: alpha(#ba2636, 0.1);
+}
+
+/* Warning & critical – sadece renk değişir, glow yok */
+#memory.warning, #cpu.warning, #battery.warning,
+#temperature.warning { color: #e54a5a; }
+
+#memory.critical, #cpu.critical, #battery.critical,
+#temperature.critical { color: #e54a5a; background: alpha(#e54a5a, 0.15); }
+
+#battery.charging { color: #ba2636; }
+
+/* Network & Bluetooth */
+#network.disconnected { color: #e54a5a; }
+#bluetooth.off, #bluetooth.disabled { color: @muted; }
+#bluetooth.connected { color: @accent; }

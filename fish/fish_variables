@@ -1,0 +1,49 @@
+# This file contains fish universal variable definitions.
+# VERSION: 3.0
+SETUVAR --export COLORTERM:truecolor
+SETUVAR --export LS_COLORS:di\x3d1\x3b38\x3b5\x3b168\x3aln\x3d38\x3b5\x3b168\x3aex\x3d38\x3b5\x3b168\x3a\x2a\x2ers\x3d38\x3b5\x3b209\x3a\x2a\x2ego\x3d38\x3b5\x3b209\x3a\x2a\x2epy\x3d38\x3b5\x3b209\x3a\x2a\x2esh\x3d38\x3b5\x3b209\x3a\x2a\x2etoml\x3d38\x3b5\x3b168\x3a\x2a\x2ejson\x3d38\x3b5\x3b168\x3a\x2aMakefile\x3d38\x3b5\x3b209\x3a\x2aREADME\x2a\x3d38\x3b5\x3b209
+SETUVAR --export PROTON:/home/fuxuras/\x2elocal/share/lutris/runners/proton/GE\x2dProton10\x2d25/proton
+SETUVAR --export --path STEAM_COMPAT_CLIENT_INSTALL_PATH:/home/fuxuras/\x2elocal/share/lutris/runners/proton/GE\x2dProton10\x2d25
+SETUVAR --export --path STEAM_COMPAT_DATA_PATH:/home/fuxuras/Games
+SETUVAR --export STEAM_HOME_DIR:/home/fuxuras/\x2esteam
+SETUVAR --export STEAM_RUNTIME:1
+SETUVAR --export TERM:xterm\x2d256color
+SETUVAR __fish_initialized:3800
+SETUVAR fish_color_autosuggestion:808080
+SETUVAR fish_color_cancel:\x2d\x2dreverse
+SETUVAR fish_color_command:ba2636
+SETUVAR fish_color_comment:c0c0c0
+SETUVAR fish_color_cwd:ba2636
+SETUVAR fish_color_cwd_root:e54a5a
+SETUVAR fish_color_end:ba2636
+SETUVAR fish_color_error:ff5f5f
+SETUVAR fish_color_escape:ba2636
+SETUVAR --export fish_color_history_current:\x2d\x2dbackground\x3d1b1b1b\x1eba2636\x1e\x2d\x2dbold
+SETUVAR fish_color_host:ba2636
+SETUVAR fish_color_host_remote:ba2636
+SETUVAR fish_color_keyword:e54a5a
+SETUVAR fish_color_normal:ffffff
+SETUVAR fish_color_operator:ba2636
+SETUVAR fish_color_option:ba2636
+SETUVAR fish_color_param:ffffff
+SETUVAR fish_color_quote:d0d0d0
+SETUVAR fish_color_redirection:e54a5a
+SETUVAR --export fish_color_search_match:\x2d\x2dbackground\x3d1b1b1b\x1eba2636\x1e\x2d\x2dbold
+SETUVAR --export fish_color_selection:\x2d\x2dbackground\x3d1b1b1b\x1eba2636\x1e\x2d\x2dbold
+SETUVAR fish_color_status:e54a5a
+SETUVAR fish_color_user:ba2636
+SETUVAR fish_color_valid_path:\x2d\x2dunderline\x1eba2636
+SETUVAR fish_key_bindings:fish_default_key_bindings
+SETUVAR fish_pager_color_background:\x1d
+SETUVAR fish_pager_color_completion:ffffff
+SETUVAR fish_pager_color_description:c0c0c0
+SETUVAR fish_pager_color_prefix:ba2636\x1e\x2d\x2dbold
+SETUVAR fish_pager_color_progress:ba2636
+SETUVAR fish_pager_color_secondary_background:\x1d
+SETUVAR fish_pager_color_secondary_completion:\x1d
+SETUVAR fish_pager_color_secondary_description:\x1d
+SETUVAR fish_pager_color_secondary_prefix:\x1d
+SETUVAR fish_pager_color_selected_background:\x2d\x2dbackground\x3dba2636
+SETUVAR fish_pager_color_selected_completion:ffffff
+SETUVAR fish_pager_color_selected_description:\x1d
+SETUVAR fish_pager_color_selected_prefix:\x1d

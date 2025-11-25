@@ -1,0 +1,102 @@
+[global]
+    monitor = 0
+    follow = mouse
+    width = (250, 350)
+    height = (0, 120)
+    origin = top-right
+    offset = (15,15)
+    notification_limit = 3
+
+    # Progress bar
+    progress_bar = true
+    progress_bar_height = 12
+    progress_bar_frame_width = 1
+    progress_bar_min_width = 150
+    progress_bar_max_width = 300
+    progress_bar_corner_radius = 0
+
+    # Appearance – mat & minimal
+    transparency = 10
+    background = "#0d0d0de6"          # deep charcoal + hafif şeffaf
+    foreground = "#f5f5f5"
+    frame_width = 1
+    frame_color = "#ba2636"
+    separator_height = 1
+    separator_color = "#1b1b1b"
+    padding = 16
+    horizontal_padding = 20
+    text_icon_padding = 15
+    gap_size = 6
+    corner_radius = 0
+
+    # Text
+    font = 0xProto Nerd Font 11
+    line_height = 0
+    markup = full
+    format = "<b>%s</b>\n%b"
+    alignment = left
+    vertical_alignment = center
+    show_age_threshold = 60
+    ellipsize = middle
+    stack_duplicates = true
+    hide_duplicate_count = false
+    show_indicators = yes
+
+    # Icons
+    enable_recursive_icon_lookup = true
+    icon_theme = Papirus-Dark
+    icon_position = left
+    min_icon_size = 32
+    max_icon_size = 48
+
+    # Behavior
+    mouse_left_click = close_current
+    mouse_middle_click = do_action, close_current
+    mouse_right_click = close_all
+    sticky_history = yes
+    history_length = 20
+    dmenu = /usr/bin/wofi -d -p dunst:
+    browser = /usr/bin/xdg-open
+
+[urgency_low]
+    background = "#0d0d0de6"
+    foreground = "#9d9d9d"
+    frame_color = "#8e2a34"
+    timeout = 3
+
+[urgency_normal]
+    background = "#0d0d0de6"
+    foreground = "#f5f5f5"
+    frame_color = "#ba2636"
+    timeout = 5
+
+[urgency_critical]
+    background = "#0d0d0de6"
+    foreground = "#e54a5a"
+    frame_color = "#e54a5a"
+    timeout = 0
+
+# Uygulama özel kurallar (artık hepsi aynı mat kırmızı)
+[Spotify]
+    appname = Spotify
+    frame_color = "#ba2636"
+
+[Discord]
+    appname = Discord
+    frame_color = "#ba2636"
+
+[Volume]
+    summary = "Volume"
+    frame_color = "#ba2636"
+
+[Brightness]
+    summary = "Brightness"
+    frame_color = "#ba2636"
+
+[Battery]
+    summary = "Battery*"
+    frame_color = "#ba2636"
+
+[Network]
+    summary = "*Network*"
+    frame_color = "#ba2636"
